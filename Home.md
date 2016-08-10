@@ -13,10 +13,8 @@ include Quincite
 
 class Node
   include UI::Component
-  include UI::Control
   def initialize(id)
     init_component
-    init_control
     self.id = id
   end
 end
